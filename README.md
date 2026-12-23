@@ -14,6 +14,8 @@ The result: `D EX` (EIGRP External) routes appear in branch routing tables — r
 
 ## 🗺️ Network Topology — 5 EIGRP Autonomous Systems
 
+![Network topology](screenshots/topology-5as.png)
+
 ```
                          SERVER-ROOM
                     ┌──────────────────────────────────┐
@@ -429,14 +431,46 @@ show ip protocols                 ! All routing protocols — EIGRP AS numbers, 
 ├── 📁 screenshots/
 │   ├── topology-5as.png
 │   ├── branch-a-show-ip-route-dex.png
-│   ├── router4-show-ip-route.png
-│   ├── router4-eigrp-neighbors-5process.png
-│   ├── router4-eigrp-traffic-5process.png
+│   ├── cross-as-ping.png
 │   ├── dhcp-server-8vlans.png
 │   ├── http-eigrp-multi-as.png
-│   └── cross-as-ping.png
+│   ├── router4-eigrp-neighbors-5process.png
+│   ├── router4-eigrp-traffic-5process.png
+│   └── router4-show-ip-route.png
 └── 📄 Project122.pkt
 ```
+
+---
+
+## 📸 Screenshots
+
+**Branch a show IP route dex**
+
+![Branch a show IP route dex](screenshots/branch-a-show-ip-route-dex.png)
+
+**Cross as ping**
+
+![Cross as ping](screenshots/cross-as-ping.png)
+
+**DHCP server 8vlans**
+
+![DHCP server 8vlans](screenshots/dhcp-server-8vlans.png)
+
+**HTTP EIGRP multi as**
+
+![HTTP EIGRP multi as](screenshots/http-eigrp-multi-as.png)
+
+**Router4 EIGRP neighbors 5process**
+
+![Router4 EIGRP neighbors 5process](screenshots/router4-eigrp-neighbors-5process.png)
+
+**Router4 EIGRP traffic 5process**
+
+![Router4 EIGRP traffic 5process](screenshots/router4-eigrp-traffic-5process.png)
+
+**Router4 show IP route**
+
+![Router4 show IP route](screenshots/router4-show-ip-route.png)
 
 ---
 
